@@ -6,6 +6,6 @@ If you make a squad from scratch, they will not have any skills.  If you make a 
 
 ![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Mark-all-Engis/mkeng-1.jpg)
 
-2. Scroll down to the bottom, and find the "ACE Options" section.  Open it, and make sure that "Is Medic" is set to either the "Regular Medic" or "Doctor" setting.
+2. Scroll down to the bottom, and find the "ACE Options" section.  Open it, and make sure that "Is Engineer" is set to either the "Engineer" or "Adv. Engineer" setting.
 
 ![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Mark-all-Engis/mkeng-2.jpg)
