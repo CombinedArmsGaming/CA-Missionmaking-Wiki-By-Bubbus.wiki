@@ -1,5 +1,7 @@
 ## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
 
+### TO-DO: Change this article for the new config file - it's a lot simpler now but quite different to what's described.  If you've reached this page and want to know about the new config, message me and I'll write an article for it.
+
 AI Caching is a feature of the framework that improves game speed by deactivating AI when they're far away from any players.  It should be enabled before you release your mission.
 
 ## Making sure AI Caching is enabled.
