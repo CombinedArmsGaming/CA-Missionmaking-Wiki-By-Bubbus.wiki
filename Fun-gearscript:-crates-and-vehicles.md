@@ -1,5 +1,7 @@
 ## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
 
+### TO-DO: Make a similar article for ACE Arsenal.  ACE Arsenal changes the process below.  If you've reached this page and want to know about ACE Arsenal loadouts, message me and I'll write an article for it.
+
 ### Advanced Gearscript abuse: crates and vehicle loadouts.
 
 Doing 'gearscript abuse' is a great way to make perfectly customized loadouts.  One of the downsides is that scripted crates and vehicles don't have the right items in them anymore.  You can fix this easily with the following process - and if you do it exactly right then it'll work for admin supply drops too!  
