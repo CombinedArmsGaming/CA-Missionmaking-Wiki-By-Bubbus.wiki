@@ -11,7 +11,7 @@ To do Gearscript this way, you will need two things:
 ### Getting ready...
 1. Get your text editor set up and go to your mission folder.  Once you're there, go into `f`, and then go into `assignGear`.  You'll find a folder full of Gearscripts.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-gearfolder.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Gearscript-made-fun/gs-gearfolder.jpg)
 
 2. If you want to edit friendly units, open up the `f_assignGear_nato.sqf` script.  
 * Enemies are `f_assignGear_csat.sqf` and independents are `f_assignGear_aaf.sqf`.  The other scripts aren't really used, but you can rename them to one of the names above to do a quick and easy gear change for the entire team.
@@ -50,12 +50,12 @@ The hard part is now done.  Now comes the fun part.
 
 1. Go into Arma's main menu and open up the Virtual Arsenal.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-virtarse.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Gearscript-made-fun/gs-virtarse.jpg)
 
 2. The Arsenal will appear, and you can equip your unit however you like.  This is the fun part!
 When you're ready, click on the "EXPORT" button.  A box will appear saying 'Data copied to clipboard'.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-sweater.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Gearscript-made-fun/gs-sweater.jpg)
 
 3. Go to your text editor and paste the loadout into a new, empty text file.
 If this worked right, you should see some lines of code.  The first one should look like this:
@@ -70,7 +70,7 @@ If it does, the next step is easy.
 
 If you're not sure, look at the picture below.  When it's done it should look like this:
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-sweatercase.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Gearscript-made-fun/gs-sweatercase.jpg)
 
 Your loadout is ready.  Now it's time to add it to the Gearscript and you're done.
 
@@ -79,7 +79,7 @@ Your loadout is ready.  Now it's time to add it to the Gearscript and you're don
 
 To be totally clear, it should look like this:
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-sweaterscript.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Gearscript-made-fun/gs-sweaterscript.jpg)
 
 7. If you did it right, your loadout is now ready to use!  When you get good at this, you will spend more time in the loadouts screen than in the text editor, and using Gearscript will become fun!
 

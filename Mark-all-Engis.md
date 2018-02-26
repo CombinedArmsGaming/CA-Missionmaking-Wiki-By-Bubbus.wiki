@@ -4,8 +4,8 @@ If you make a squad from scratch, they will not have any skills.  If you make a 
 
 1. Select the engineer, and double click to get into the Attributes page.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Mark-all-Engis/mkeng-1.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Mark-all-Engis/mkeng-1.jpg)
 
 2. Scroll down to the bottom, and find the "ACE Options" section.  Open it, and make sure that "Is Engineer" is set to either the "Engineer" or "Adv. Engineer" setting.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Mark-all-Engis/mkeng-2.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Mark-all-Engis/mkeng-2.jpg)

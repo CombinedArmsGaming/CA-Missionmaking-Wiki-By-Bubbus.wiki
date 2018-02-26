@@ -6,7 +6,7 @@ If you give waypoints to a pre-placed vehicle or squad, they may not work.  Here
 
 Drag your crew out of the vehicle by clicking on their icons and then dragging them.  Your crew should look similar to the image below.  All crew belong to the same squad, and the vehicle commander is the squad commander.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Test-waypoints/tw-crew.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Test-waypoints/tw-crew.jpg)
 
 If it's done right, a black line should go from the commander to the first waypoint when the crew are taken out of the vehicle.
 
@@ -14,13 +14,13 @@ If it's done right, a black line should go from the commander to the first waypo
 
 Double-click on your vehicle commander to open his Attributes page.  Make sure his Rank is set higher than the other crewmen.  Then make sure he is in the commander's seat of the vehicle.  If the vehicle doesn't have a commander's seat, then he should be put into the driver's seat instead.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Test-waypoints/tw-crewpos.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Test-waypoints/tw-crewpos.jpg)
 
 3. Your vehicle route might have a `HOLD` waypoint in it.
 
 `HOLD` waypoints are useful to make a unit wait until an event happens.  Sometimes you can accidentally put a `HOLD` waypoint in a patrol route, and then get confused by your vehicle holding still for no reason.  Look for this situation - you can delete a waypoint without breaking the route, so just delete the `HOLD` waypoint here.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Test-waypoints/tw-hold.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Test-waypoints/tw-hold.jpg)
 
 4. Your driver might be AI Cached.
 

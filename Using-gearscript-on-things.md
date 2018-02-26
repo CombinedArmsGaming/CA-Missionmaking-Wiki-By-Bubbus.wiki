@@ -4,7 +4,7 @@
 
 1. Go to your Gearscript.  Use your text editor's Find All feature to find the word "case".  You should see something like like this:
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-case.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Gearscript-made-fun/gs-case.jpg)
 
 Each of those lines is a loadout.  "co" is commander, "crate_small" is a small crate...
 
@@ -13,7 +13,7 @@ Each of those lines is a loadout.  "co" is commander, "crate_small" is a small c
 ["co",this] call f_fnc_assignGear;
 ```
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-commander.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Gearscript-made-fun/gs-commander.jpg)
 
 This will turn your player into a commander.  This code knows if the player is a friendly or enemy unit, and will automatically use the correct loadout.  
 

@@ -2,11 +2,11 @@
 
 If you do things like copy + paste units or take them out of vehicles and put them back in, their squad membership might get messed up.  If you forget to rename the unit roles then you might end up with 'duplicate' slots in the roster screen too.  Here's an example of where this has happened:
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Roster-issues/ri-roster.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Roster-issues/ri-roster.jpg)
 
 Here's what this blob of units looks like in the editor:
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Roster-issues/ri-blob.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Roster-issues/ri-blob.jpg)
 
 So what happened?  
 

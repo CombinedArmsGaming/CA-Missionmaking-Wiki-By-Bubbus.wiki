@@ -8,13 +8,13 @@ Doing 'gearscript abuse' is a great way to make perfectly customized loadouts.  
 
 1. Look at the loadouts you made before.  You will see some lines which do things like `addItemToUniform` and `addItemToBackpack`.  These are usually things like ammo, bandages and grenades.  I've highlighted some examples below:
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-items.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Gearscript-made-fun/gs-items.jpg)
 
 Every item that you can put in a loadout can also be added to a crate or a vehicle.  Including uniforms and weapons!
 
 2. Copy the names of items which you want to put into a crate or vehicle. These usually look like `"ACE_morphine"` or `"rhs_mag_smaw_HEDP"`.  Make a list of these names, like the one I've made below:
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-list.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Gearscript-made-fun/gs-list.jpg)
 
 3. Change each of the lines in your list (for example, `"ACRE_PRC152"`), change it so it looks like this:
 ```
@@ -46,7 +46,7 @@ case "crate_med":
 
 When you're finished, it should look like this:
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-cratelist.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Gearscript-made-fun/gs-cratelist.jpg)
 
 You're done!  This is a Gearscript loadout which works on crates and vehicles instead of players.  You can paste it into the Gearscript beside your player loadouts and it'll work fine.
 

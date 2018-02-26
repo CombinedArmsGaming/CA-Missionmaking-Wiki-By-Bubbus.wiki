@@ -14,7 +14,7 @@ If this method sounds like it'll work for you, here's how to set it up:
 
 1. Create two players.  Make sure they are able to deal with vehicular threats if your mission contains them.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Time-Trial-Mission/tt-2ply.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Time-Trial-Mission/tt-2ply.jpg)
 
 2. Select one of them and double click to bring up the Attributes page.
 Paste this code into the "Init" box:
@@ -23,7 +23,7 @@ this setVariable ["ace_w_allow_dam",false,true];
 this allowDamage false;
 ```
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Time-Trial-Mission/tt-code.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Time-Trial-Mission/tt-code.jpg)
 
 3. Start the mission with your friend.  Ideally you should do this on a dedicated server so you can do the [script-testing procedure](./Test-All-Scripts) at the same time, to save time.
 

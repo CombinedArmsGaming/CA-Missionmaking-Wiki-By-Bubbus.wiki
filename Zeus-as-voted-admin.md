@@ -8,7 +8,7 @@ By default, Zeus access is only for admins who log in with a password.  If you d
 
 1. Go to the map screen (press `M`) and look for your logic objects.  You will find two large hexagonal 'eye' icons.  
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Zeus-as-voted-admin/zv-map.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Zeus-as-voted-admin/zv-map.jpg)
 
 Do this for each of them:
 
@@ -17,4 +17,4 @@ Do this for each of them:
 #adminVoted
 ```
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Zeus-as-voted-admin/zv-voted.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Zeus-as-voted-admin/zv-voted.jpg)

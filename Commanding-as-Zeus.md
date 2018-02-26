@@ -6,7 +6,7 @@ Sometimes nobody will be willing to step up as commander (CO) to lead the player
 
 1. Spawn a player somewhere in the center of the mission area.  Make sure he's close enough to every part of the mission area that he will be able to use his radio to contact the players (generally within a 10km radius).
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/CO-as-Zeus/cz-zeusply.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/CO-as-Zeus/cz-zeusply.jpg)
 
 2. Go to the player, right click on him and select `Edit Loadout...`.
 

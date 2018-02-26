@@ -2,17 +2,17 @@
 
 The first thing a player sees when they start a mission is the date, time and location that they're in.  If these aren't correct, the mission's immersion could be broken from the very beginning.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Set-date/sd-sittext.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Set-date/sd-sittext.jpg)
 
 ## Setting the date.
 
 1. Go to the Attributes drop-down at the top of the editor screen, and select `Environment...` (can also press `CTRL+I` as a hotkey).
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Set-date/sd-env.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Set-date/sd-env.jpg)
 
 2. Set the date and time at the top of the page.  Different dates can have different sunrise/set times, which can be useful for dusk or dawn missions.  Some dates also have different phases of the moon, which can be good for night-time missions without NVGs.  In the picture below, Saturday has a full moon!
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Set-date/sd-moon.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Set-date/sd-moon.jpg)
 
 ## Changing the date.
 

@@ -25,7 +25,7 @@ When you see one of these lines, you can delete everything between the stars and
 This code file ignores new lines unless they have this tag just before or just after them.
 
 Here's an example of my edited briefing file (picture is cut-off on the right-hand side):
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Add-briefing-text/at-code.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Add-briefing-text/at-code.jpg)
 
 And here's how it looks in-game:
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Add-briefing-text/at-briefing.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Add-briefing-text/at-briefing.jpg)

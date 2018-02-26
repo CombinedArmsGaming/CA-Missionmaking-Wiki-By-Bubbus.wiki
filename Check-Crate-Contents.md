@@ -8,7 +8,7 @@ Gearscript contains gear definitions for crates.  This means you can fill up a c
 
 1. Spawn your crate and double-click it to open the 'Attributes' page.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Check-Crate-Contents/cc-crate.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Check-Crate-Contents/cc-crate.jpg)
 
 2. Paste the following code into the 'Init' box:
 
@@ -49,4 +49,4 @@ Crates have contents inside them by default.  If your crate uses Gearscript to f
 
 2. Find the 'Equipment Storage' section and click on the 'CLEAR' button.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Check-Crate-Contents/cc-clear.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Check-Crate-Contents/cc-clear.jpg)

@@ -30,13 +30,13 @@ Make a list of your loadout names and keep them handy, you'll need them later.
 
 You'll see a few triggers listed.  Select the 500m one and drag it onto the map.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Make-spawn-triggers/mt-trigger.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Make-spawn-triggers/mt-trigger.jpg)
 
 2. Double-click on the trigger's flag icon to open its 'Attributes' page.  Find the `Variable Name` text-box and use it to give this trigger a unique name.  In this example, I've called the trigger `port_city_west`.  Copy this name with `CTRL+C` - you'll need it later.
 
 After that, change the size of the trigger to be 50m less than your AI Caching distance.  Mine is 1000m, so my trigger will be 950m wide from its center to its edge.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Make-spawn-triggers/mt-varname.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Make-spawn-triggers/mt-varname.jpg)
 
 3. Go to your text editor and open a new page.  Make a list of the units you want to spawn, using the Gearscript loadouts you made earlier.  The list should have all loadout names quoted (like `"ar"`) and the list should be wrapped in square brackets `[` and `]`.
 
@@ -58,17 +58,17 @@ We can pinpoint these places with Empty Markers.
 
 Go to the Markers sidebar (press F6).  Search for the word `empty` to find the Empty Marker.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Make-spawn-triggers/mt-empty.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Make-spawn-triggers/mt-empty.jpg)
 
 These are special markers which don't show up on the map when the mission runs.  Drag one onto the map, near the center of your marker.
 
 If you copied the trigger's name from earlier, you can paste it into the marker's name and put a number on the end.  I called my marker `port_city_west_1`.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Make-spawn-triggers/mt-mkname.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Make-spawn-triggers/mt-mkname.jpg)
 
 6. Create a new Empty Marker at the place your squad should attack.  Give it a name - I called mine `port_city_west_attack`.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Make-spawn-triggers/mt-mknames.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Make-spawn-triggers/mt-mknames.jpg)
 
 7. Look at the line of code below.  This makes my 6-man squad spawn at `port_city_west_1` and then try to attack `port_city_west_attack`.
 ```
@@ -84,7 +84,7 @@ After that, make sure to tick the `Server Only` tick-box.
 
 Finally, set the `Activation` and `Activation Type` boxes.  I set mine to `BLUFOR` and `Present`, so the trigger will activate when a friendly player enters the trigger.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Make-spawn-triggers/mt-pasted.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Make-spawn-triggers/mt-pasted.jpg)
 
 This is everything you need to make a spawn trigger.  When any player enters the trigger circle, the squad will spawn.
 
@@ -144,7 +144,7 @@ Why is this so important?
 
 This happened to me once.  I had a trigger which spawned 45 enemies slowly (1 minute to spawn them all).  Because I forgot about this, _this_ happened:
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Make-spawn-triggers/mt-manyai.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Make-spawn-triggers/mt-manyai.jpg)
 (Picture courtesy of Yozer.)
 
 Doesn't look too bad?  There's **over 1200** enemies there.  The mission had to be cancelled.  _Don't let this be you!_
@@ -161,7 +161,7 @@ Think about this:
 
 Always try to keep spawn markers roughly 100m away from the trigger's center at most.  Need to cover a large town with enemies?  Make more triggers!  That's what I did for my nuclear-bomb hunt mission:
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Make-spawn-triggers/mt-multitrigger.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Make-spawn-triggers/mt-multitrigger.jpg)
 
 There's three triggers here: the center of town, the south-west district and the north-east district.  This makes sure that players never have enemies spawn right in front of them, and also makes the enemies only spawn in when needed: you're not going to spawn north-east enemies until players have moved through the south-west.
 

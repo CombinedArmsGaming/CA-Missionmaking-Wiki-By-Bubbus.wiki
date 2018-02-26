@@ -22,7 +22,7 @@ Resist the temptation to spew out all the lore at briefing time - that's what Re
 
 1. Write out a nice explanation of where the mission is, what's going on etc. in the Reddit slotting post.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Pre-run-preparations/pr-post.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Pre-run-preparations/pr-post.jpg)
 
 This is your definitive mission description.  If a player is interested in the lore, they will read this.  If they don't read this and then ask questions at the briefing, simply say "It's all on Reddit".  They'll get the hint eventually.
 

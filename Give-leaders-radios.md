@@ -22,7 +22,7 @@ If you have a special forces squad or some other infantry team which operates a 
 
 ## How to add these radios.
 
-By default, all troops are given an `AN/PRC-343` radio by the ACRE2 mod.  Some leaders are given an `AN/PRC-152` radio, but this seems to be less reliable.  To make sure each leader gets the correct radio, follow the process shown in Step 2 of the ['Give Engineers Toolkits'](https://github.com/Bubbus/CA-Missionmaking-Wiki/wiki/Give-Engis-Toolkits#2-use-a-line-of-code-to-add-a-toolkit-to-their-uniform) page (of course, giving them radios instead of toolkits).
+By default, all troops are given an `AN/PRC-343` radio by the ACRE2 mod.  Some leaders are given an `AN/PRC-152` radio, but this seems to be less reliable.  To make sure each leader gets the correct radio, follow the process shown in Step 2 of the ['Give Engineers Toolkits'](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/wiki/Give-Engis-Toolkits#2-use-a-line-of-code-to-add-a-toolkit-to-their-uniform) page (of course, giving them radios instead of toolkits).
 
 Here are the game's internal names for each radio - in the process linked above, replace the toolkit with one of these:
 
