@@ -6,11 +6,11 @@ If you have a mission which uses troops from different nationalities, you might 
 
 1. Go into your mission folder, then go to `f/radios/acre2/`.  Open up `acre2_settings.sqf`.
 
-![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki/raw/master/Setup-Babel-Languages/bl2-folder.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Setup-Babel-Languages/bl2-folder.jpg)
 
 2. This is the configuration file for ACRE2 radios - and also for the language system.  Scroll down the file until you see a section like this:
 
-![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki/raw/master/Setup-Babel-Languages/bl2-a2config.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Setup-Babel-Languages/bl2-a2config.jpg)
 
 This controls which languages exist in your mission, and who speaks them.  Languages are grouped by their ID-name, and their display name.  See below:
 
@@ -28,10 +28,10 @@ This also works:
 
 Here are a few examples:
 
-![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki/raw/master/Setup-Babel-Languages/bl-fullenglish.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Setup-Babel-Languages/bl-fullenglish.jpg)
 This makes everyone in the mission speak English.  This is useful for when you want players to understand enemy speech - which is cool if you're Zeusing and want to taunt them.
 
-![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki/raw/master/Setup-Babel-Languages/bl-klingon.jpg)
+![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Setup-Babel-Languages/bl-klingon.jpg)
 This makes BLUFOR speak one language, and INDFOR and OPFOR share another language.  This also shows that the languages don't need to make sense, and the BLUFOR language doesn't need to be English...
 
 4. Save the file.  You're done.
