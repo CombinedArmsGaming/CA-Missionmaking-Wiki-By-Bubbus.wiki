@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 Custom endings aren't necessary, but they do look cool.  Well-written ones add a sense of accomplishment to the mission, and can explain more about how the mission ends.
 

@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 If your briefing will take a few minutes, you can give the players something to read.  The framework makes this a little easier to do.
 

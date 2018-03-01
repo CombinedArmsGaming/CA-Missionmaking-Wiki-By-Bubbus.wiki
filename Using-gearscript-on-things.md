@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 ## Using Gearscript on players, vehicles and crates.
 

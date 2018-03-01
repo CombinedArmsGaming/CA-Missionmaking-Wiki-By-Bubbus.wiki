@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 Sometimes nobody will be willing to step up as commander (CO) to lead the players through the mission.  This can become a problem if nobody else wants to take on the burden.  In these cases there is precedent for the Zeus player to act as the CO and you should be prepared for it.
 

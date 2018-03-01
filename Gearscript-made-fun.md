@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 It's more than likely that you'll want to customize the gear that your players and enemies are wearing and using.  For CA missions, our mission framework has Gearscript, which lets you set a unit's gear with a single line of code.
 
@@ -18,6 +18,6 @@ There's another way to use Gearscript, that sacrifices some of the upsides to ne
 
 ## [Doing 'Gearscript' (the fun way).](./Gearscript-the-fun-way)
 
-## [Advanced Gearscript abuse: crates and vehicle loadouts](./Fun-gearscript:-crates-and-vehicles)
+## [Advanced Gearscript abuse: crates and vehicle loadouts](./Fun-gearscript,-crates-and-vehicles)
 
 ## [Using Gearscript on players, vehicles and crates.](./Using-gearscript-on-things)

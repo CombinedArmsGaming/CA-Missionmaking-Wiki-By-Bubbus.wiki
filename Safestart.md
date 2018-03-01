@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 SafeStart is a feature which stops players killing eachother at the start of the mission.  It does this by deleting bullets and grenades before they can be fired or thrown.
 

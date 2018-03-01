@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 ### TO-DO: Make a similar article for ACE Arsenal.  ACE Arsenal trims a few steps away from the process below.  If you've reached this page and want to know about ACE Arsenal loadouts, message me and I'll write an article for it.
 
@@ -123,4 +123,4 @@ _attachments = [_attach1,_scope1]; // The default attachment set for most units,
 
 ## Note about crates
 If you follow this guide, some supply crates will have the wrong items inside.  It's very fixable though, just follow the steps below:
-### > [Advanced Gearscript abuse: crates and vehicle loadouts](./Fun-gearscript:-crates-and-vehicles)
+### > [Advanced Gearscript abuse: crates and vehicle loadouts](./Fun-gearscript,-crates-and-vehicles)

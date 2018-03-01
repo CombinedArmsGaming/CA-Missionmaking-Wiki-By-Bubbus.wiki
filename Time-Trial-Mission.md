@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 A regular CA mission should take two hours to run.  If it's any more, some players get annoyed and leave.  If it's too short, players feel they didn't get enough action.
 

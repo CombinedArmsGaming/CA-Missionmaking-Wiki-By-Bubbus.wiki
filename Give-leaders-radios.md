@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 ### TO-DO: Add ACRE Config tutorial for reliable class-based radios - it's the best and easiest way to guarantee working radios.  If you've reached this page and want to know about the ACRE Config settings, message me and I'll write an article for it.
 

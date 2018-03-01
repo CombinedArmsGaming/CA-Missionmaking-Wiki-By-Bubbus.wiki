@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 The first thing a player sees when they start a mission is the date, time and location that they're in.  If these aren't correct, the mission's immersion could be broken from the very beginning.
 

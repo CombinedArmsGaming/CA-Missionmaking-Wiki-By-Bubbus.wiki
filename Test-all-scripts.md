@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 If you create or download a script to use in your mission, make sure you test it out.  SQF is a fickle scripting language and is liable to fail in ways you don't expect until it's too late.
 

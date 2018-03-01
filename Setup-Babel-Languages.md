@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 If you have a mission which uses troops from different nationalities, you might want to change the ACRE2 Babel languages so that the players 'speak' Russian instead of English, or the enemies speak German instead of Greek.  Here's how:
 

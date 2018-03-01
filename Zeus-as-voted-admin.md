@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 ### TO-DO: There is a way to configure Zeus slots so you don't even need to be an admin in order to use Zeus - this makes it much easier and less error-prone to work with.  If you've reached this page and are interested in doing this, message me and I'll write an article for it.
 

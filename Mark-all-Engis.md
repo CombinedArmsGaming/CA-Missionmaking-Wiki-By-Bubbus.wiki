@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 If you make a squad from scratch, they will not have any skills.  If you make a player an Engineer, he might not be able to do engineer things.  Here's how to fix this:
 

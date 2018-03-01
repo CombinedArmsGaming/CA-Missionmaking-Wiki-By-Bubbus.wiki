@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 ### TO-DO: Change this article for the new config file - it's a lot simpler now but quite different to what's described.  If you've reached this page and want to know about the new config, message me and I'll write an article for it.
 

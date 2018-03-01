@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 ### TO-DO: An update was made to ACE which makes it much easier to do this now.  It's very easy to find, but if you're interested in learning more then message me and I'll write an article about it.
 

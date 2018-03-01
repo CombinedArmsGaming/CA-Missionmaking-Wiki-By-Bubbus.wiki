@@ -1,4 +1,4 @@
-## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
+## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET.-A-checklist.)
 
 When you're making a mission you can place AI enemies very easily.  This is useful for placing snipers, VIPs and special units, but every AI that exists takes up server time.  If you have too many AI out at a time, the server will slow down and the game will become laggy.
 
