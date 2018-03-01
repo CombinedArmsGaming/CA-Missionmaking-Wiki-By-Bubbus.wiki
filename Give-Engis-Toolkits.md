@@ -46,3 +46,9 @@ If a vehicle already has a toolkit, this will simply give it a 2nd toolkit.  If 
 ## 4. Put a toolkit in all vehicles.
 
 Like above, but for every vehicle.  This means the engineer doesn't need to carry a heavy toolkit around all the time - whenever a vehicle needs help, the engineer can use the vehicle's toolkit.
+
+## IMPORTANT NOTE ABOUT #3 and #4:
+
+If you put a toolkit inside the vehicles, make sure each engineer has enough inventory space to pick up the toolkit.
+
+A toolkit is a big item and will take up half of the space of a regular backpack, so make sure each engineer is equipped with a backpack with half of its space empty.
