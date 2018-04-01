@@ -50,3 +50,9 @@ Crates have contents inside them by default.  If your crate uses Gearscript to f
 2. Find the 'Equipment Storage' section and click on the 'CLEAR' button.
 
 ![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Check-Crate-Contents/cc-clear.jpg)
+
+## Ensuring crates are usable.
+
+If crates are marked as "simulation disabled" via their properties page, they may not be usable in-game on dedicated servers - even if you can use them just fine while testing.
+
+It might be tempting to mark an object as simulation-disabled to stop it dropping to the floor etc, but players might not be able to use it during the mission.  Play it safe, and don't do this.
