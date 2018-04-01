@@ -23,7 +23,6 @@ Paste this code into the "Init" box:
 ```
 This is a mission framework command which gives the unit godmode - with some caveats.  True godmode is difficult to achieve in Arma 3, you will still be vulnerable to things like backblast, artillery, vehicle explosions...  be careful!
 
-![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Time-Trial-Mission/tt-code.jpg)
 
 3. Start the mission with your friend.  Ideally you should do this on a dedicated server so you can do the [script-testing procedure](./Test-All-Scripts) at the same time, to save time.
 
