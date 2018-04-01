@@ -19,9 +19,9 @@ If this method sounds like it'll work for you, here's how to set it up:
 2. Select one of them and double click to bring up the Attributes page.
 Paste this code into the "Init" box:
 ```
-this setVariable ["ace_w_allow_dam",false,true];
-this allowDamage false;
+[this] call ca_fnc_giveUnitGodmode;
 ```
+This is a mission framework command which gives the unit godmode - with some caveats.  True godmode is difficult to achieve in Arma 3, you will still be vulnerable to things like backblast, artillery, vehicle explosions...  be careful!
 
 ![](https://github.com/CombinedArmsGaming/CA-Missionmaking-Wiki-By-Bubbus/raw/master/Time-Trial-Mission/tt-code.jpg)
 
