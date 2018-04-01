@@ -18,6 +18,7 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * [Add extra tracks to tanks.](./Add-Repair-Supplies)
 * [Empty out all empty or scripted crates.](./Check-Crate-Contents)
 * [Fill up all custom-filled crates.](./Check-Crate-Contents)
+* [Make sure crates are usable on dedis.](./Check-Crate-Contents)
 * [Give all players a loadout.](./Gearscript-made-fun)
 * [Visually inspect all loadouts.](./Gearscript-made-fun)
 * [Make sure all loadouts are not overloaded.](./Gearscript-made-fun)
