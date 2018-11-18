@@ -41,3 +41,4 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * [Check the roster for squad names and structure errors.](./Roster-issues)
 * [Make sure all spawn triggers and spawn calls are server only (_very_ important).](./Make-spawn-triggers)
 * [Make a list of radio channels for each squad or vehicle.](./Pre-run-preparations)
+* Check that side relations are what you intend.
